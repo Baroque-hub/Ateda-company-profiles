@@ -28,7 +28,7 @@ export default function ShowcaseSlider() {
       >
         {showcaseSlides.map(slide => (
           <div key={slide.title} className="relative h-[340px] w-full shrink-0 md:h-[440px]">
-            <img src={slide.image} alt={slide.title} className="h-full w-full object-cover" />
+            <img src={slide.image.startsWith("/") ? slide.image.slice(1) : slide.image} alt={slide.title} className="h-full w-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-900/40 to-transparent" />
             <div className="absolute inset-x-0 bottom-0 p-6 text-white md:p-10">
               <span className="inline-block rounded-full bg-hijau px-3 py-1 text-xs font-semibold uppercase tracking-wide text-white">
