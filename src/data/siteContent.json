@@ -2,38 +2,60 @@
   "company": {
     "name": "PT Mitra Atedaselaras",
     "motto": "Mitra Membangun",
-    "headline": "Mitra Anda mengelola lahan hijau yang produktif dan terawat",
-    "sub": "Layanan kehutanan, pertanian, perkebunan, lanskap, lapangan golf, dan pusat rekreasi.",
-    "about": "PT Mitra Atedaselaras mendampingi pemilik dan pengelola lahan sejak tahap perencanaan, pelaksanaan, hingga pemeliharaan.",
-    "phone": "+62 812-0000-0000",
-    "whatsapp": "6281200000000",
+    "headline": "Rancang Bangun Fasilitas Industri Pertanian & Perkebunan Modern",
+    "sub": "PT. Mitra Atedaselaras menghadirkan perencanaan arsitektural, rekayasa teknik, dan konstruksi terintegrasi untuk meningkatkan efisiensi operasional agribisnis di seluruh Indonesia.",
+    "about": "PT. MITRA ATEDASELARAS adalah perusahaan yang bergerak di bidang perencanaan rancang bangun yang terkait dengan fasilitas industri pertanian dan perkebunan modern. Perusahaan ini spesialis dalam merancang dan membangun fasilitas yang di butuhkan bagi para petani modern di seluruh Indonesia.",
+    "phone": "+62 89514550510",
+    "whatsapp": "6289514550510",
     "waMessage": "Halo PT Mitra Atedaselaras, saya ingin berkonsultasi.",
-    "email": "info@contoh.co.id",
-    "address": "Jl. Contoh Raya No. 10, Jakarta",
-    "mapQuery": "Jakarta, Indonesia",
-    "hours": "Senin–Jumat, 08.00–17.00 WIB",
+    "email": "mitra@atedaselaras.co.id",
+    "address": "Jl Raya Alternatif Cibubur - Kota Bekasi",
+    "mapQuery": "https://maps.app.goo.gl/a6o8zXYBtxZyUJwf9",
+    "hours": "Senin–Jumat, 08.30–17.00 WIB",
     "socials": [
-      { "label": "Instagram", "url": "https://instagram.com/" },
-      { "label": "LinkedIn", "url": "https://linkedin.com/" }
+      {
+        "label": "Instagram",
+        "url": "https://instagram.com/"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/"
+      }
     ]
   },
-  "vision": "Menjadi mitra tepercaya dalam pengelolaan lahan hijau yang produktif dan lestari di Indonesia.",
-  "missions": [
-    "Memberi solusi sesuai kondisi lahan.",
-    "Bekerja aman, terukur, dan ramah lingkungan.",
-    "Membangun kemitraan jangka panjang."
-  ],
-  "values": ["Integritas", "Ketelitian", "Kelestarian", "Kemitraan"],
-  "usps": [
-    { "title": "Satu mitra, banyak keahlian", "text": "Dari hutan tanaman hingga lapangan golf dalam satu koordinasi." },
-    { "title": "Berbasis survei lapangan", "text": "Rekomendasi disusun dari kondisi tanah, air, dan iklim setempat." },
-    { "title": "Laporan berkala", "text": "Progres pekerjaan terdokumentasi dan mudah dipantau." }
-  ],
-  "team": [
-    { "role": "Direktur Utama", "text": "Arah perusahaan dan kemitraan" },
-    { "role": "Manajer Operasional", "text": "Pelaksanaan proyek dan mutu" },
-    { "role": "Ahli Agronomi & Kehutanan", "text": "Kajian teknis lahan" },
-    { "role": "Arsitek Lanskap", "text": "Perancangan ruang hijau" }
+  "showcaseSlides": [
+    {
+      "title": "Kehutanan & Rehabilitasi Lahan",
+      "tag": "Layanan Utama",
+      "desc": "Pengembangan hutan tanaman, pembibitan, hingga pemeliharaan tegakan secara terukur.",
+      "image": "/images/showcase-kehutanan.svg",
+      "to": "/layanan",
+      "cta": "Lihat Layanan"
+    },
+    {
+      "title": "Lanskap & Kawasan Rekreasi",
+      "tag": "Layanan & Material",
+      "desc": "Perancangan dan pembangunan taman komersial, kawasan industri, serta ruang terbuka hijau.",
+      "image": "/images/showcase-lanskap.jpg",
+      "to": "/layanan",
+      "cta": "Lihat Layanan"
+    },
+    {
+      "title": "Rumput & Lapangan Golf",
+      "tag": "Produk & Konstruksi",
+      "desc": "Penyediaan rumput Zoysia dan Bermuda, drainase, serta perawatan green dan fairway.",
+      "image": "/images/showcase-golf.jpg",
+      "to": "/produk",
+      "cta": "Lihat Produk"
+    },
+    {
+      "title": "Bibit Unggul & Hortikultura",
+      "tag": "Katalog Produk",
+      "desc": "Bibit pohon keras, buah, tanaman hias, serta pupuk dan sistem irigasi terpadu.",
+      "image": "/images/showcase-pembibitan.svg",
+      "to": "/produk",
+      "cta": "Lihat Produk"
+    }
   ],
   "services": [
     {
@@ -96,115 +118,211 @@
       "name": "Automatic Fertigation System",
       "image": "/images/products/automatic-fertigation-system.jpg",
       "desc": "Peralatan fertigasi multi-saluran otomatis berbasis teknologi injektor Venturi untuk pemberian nutrisi tanaman secara akurat dan efisien.",
-      "variants": ["Pemberian pupuk secara simultan", "Otonomi penuh irigasi & nutrisi", "Kontrol instalasi kapan saja via APP"]
+      "variants": [
+        "Pemberian pupuk secara simultan",
+        "Otonomi penuh irigasi & nutrisi",
+        "Kontrol instalasi kapan saja via APP"
+      ]
     },
     {
       "name": "AZUD Automatic Filter",
       "image": "/images/products/azud-automatic-filter.jpg",
       "desc": "Solusi filtrasi air otomatis dengan pembersihan mandiri (self-cleaning) berteknologi cakram dan saringan untuk hemat air dan energi.",
-      "variants": ["Modularitas & kompatibilitas tinggi", "Sistem ringkas & mudah dipasang", "Perawatan mudah tanpa alat khusus"]
+      "variants": [
+        "Modularitas & kompatibilitas tinggi",
+        "Sistem ringkas & mudah dipasang",
+        "Perawatan mudah tanpa alat khusus"
+      ]
     },
     {
       "name": "Sumisansui Mark II",
       "image": "/images/products/sumisansui-mark-ii.png",
       "desc": "Selang irigasi polietilen khusus untuk penyiraman merata dengan tekanan kerja 0,2–0,8 kg/cm².",
-      "variants": ["Lebar tabung 50 mm", "Debit standar 130–480 cc/mnt·m", "Panjang 100 m/gulungan (5 gulungan)"]
+      "variants": [
+        "Lebar tabung 50 mm",
+        "Debit standar 130–480 cc/mnt·m",
+        "Panjang 100 m/gulungan (5 gulungan)"
+      ]
     },
     {
       "name": "Mini Wobler",
       "image": "/images/products/mini-wobler.png",
       "desc": "Kepala kabut/sprinkler Senninger dengan aksi putar off-center untuk cakupan seragam pada tekanan rendah di pembibitan.",
-      "variants": ["Lemparan multi-level 10°", "Laju aliran 0,42–2,18 gpm", "Tekanan 15–25 psi (1/2\" NPT)"]
+      "variants": [
+        "Lemparan multi-level 10°",
+        "Laju aliran 0,42–2,18 gpm",
+        "Tekanan 15–25 psi (1/2\" NPT)"
+      ]
     },
     {
       "name": "XH Wobler",
       "image": "/images/products/xh-wobler.png",
       "desc": "Sprinkler berteknologi putar off-center dengan counter-balance untuk pola penyiraman seragam di area luas dan penguapan rendah.",
-      "variants": ["Model sudut tinggi & menengah", "Koneksi 3/4\" atau 1/2\" M NPT", "Nozel berkode warna tahan lama"]
+      "variants": [
+        "Model sudut tinggi & menengah",
+        "Koneksi 3/4\" atau 1/2\" M NPT",
+        "Nozel berkode warna tahan lama"
+      ]
     },
     {
       "name": "Yamaho",
       "image": "/images/products/yamaho.png",
       "desc": "Nozel penyemprot kipas datar berbantuan udara 110° dengan penyimpangan minimal untuk aplikasi volume rendah (25 L/1000 m²).",
-      "variants": ["Yamaho Blue (0,51–0,62 L/mnt)", "Yamaho Yellow (0,76–0,93 L/mnt)", "Yamaho Green (1,06–1,30 L/mnt)"]
+      "variants": [
+        "Yamaho Blue (0,51–0,62 L/mnt)",
+        "Yamaho Yellow (0,76–0,93 L/mnt)",
+        "Yamaho Green (1,06–1,30 L/mnt)"
+      ]
     },
     {
       "name": "Naan 7110",
       "image": "/images/products/naan-7110.png",
       "desc": "Sprinkler modular dengan kopling bayonet untuk irigasi, perbanyakan tanaman, iklim mikro, rumah kaca, dan pembibitan.",
-      "variants": ["11 nozel berkode warna (23–333 L/jam)", "Tekanan kerja 1,5–3,0 bar", "Diameter basah 1,7–11,0 m + LPD"]
+      "variants": [
+        "11 nozel berkode warna (23–333 L/jam)",
+        "Tekanan kerja 1,5–3,0 bar",
+        "Diameter basah 1,7–11,0 m + LPD"
+      ]
     },
     {
       "name": "Irrigation Fittings",
       "image": "/images/products/irrigation-fittings.png",
       "desc": "Aksesori konektor irigasi mikro AZUD (Made in Spain) dengan penyegelan presisi dan ketahanan kimia terhadap pupuk.",
-      "variants": ["Koneksi keamanan maksimum", "Pemasangan cepat & praktis", "Tahan bahan kimia pupuk"]
+      "variants": [
+        "Koneksi keamanan maksimum",
+        "Pemasangan cepat & praktis",
+        "Tahan bahan kimia pupuk"
+      ]
     },
     {
       "name": "Azud Air Release Valve",
       "image": "/images/products/azud-air-release-valve.png",
       "desc": "Katup pelepas udara efek ganda (Made in Spain) untuk mengeluarkan udara saat pipa terisi dan melindungi pipa saat pengosongan.",
-      "variants": ["Body polyamide fiberglass tahan UV", "Kapasitas udara min. 295 cfm", "Tekanan kerja hingga 225 psi / 16 bar"]
+      "variants": [
+        "Body polyamide fiberglass tahan UV",
+        "Kapasitas udara min. 295 cfm",
+        "Tekanan kerja hingga 225 psi / 16 bar"
+      ]
     },
     {
       "name": "Azud Drip Emmiter Navia",
       "image": "/images/products/azud-drip-emmiter-navia.png",
       "desc": "Dripper irigasi presisi (Made in Spain) dengan teknologi Pressure Compensating untuk lahan datar maupun miring.",
-      "variants": ["Pressure Compensating: 2,2L – 25L", "Non-Drain: 2,2L – 7,8L", "Kompatibel selang PE 16/20 mm & 5 mm"]
+      "variants": [
+        "Pressure Compensating: 2,2L – 25L",
+        "Non-Drain: 2,2L – 7,8L",
+        "Kompatibel selang PE 16/20 mm & 5 mm"
+      ]
     },
     {
       "name": "Azud Disc Filter Modular 100",
       "image": "/images/products/azud-disc-filter-modular-100.png",
       "desc": "Filter cakram manual (Made in Spain) untuk aliran irigasi tekanan rendah dengan ketahanan tinggi dan perawatan mudah.",
-      "variants": ["Max Pressure 8 bar / 116 psi", "Flowrate 6 m³/jam (26 gpm)", "Kerapatan 130 Micron / 120 Mesh"]
+      "variants": [
+        "Max Pressure 8 bar / 116 psi",
+        "Flowrate 6 m³/jam (26 gpm)",
+        "Kerapatan 130 Micron / 120 Mesh"
+      ]
     },
     {
       "name": "Azud Screen Filter Modular 300",
       "image": "/images/products/azud-screen-filter-modular-300.png",
       "desc": "Filter saringan mesh stainless steel AISI 316 manual (Made in Spain) untuk kinerja penyaringan optimal.",
-      "variants": ["Max Pressure 10 bar / 145 psi", "Flowrate 50 m³/jam (220 gpm)", "Kerapatan 130 Micron / 120 Mesh"]
+      "variants": [
+        "Max Pressure 10 bar / 145 psi",
+        "Flowrate 50 m³/jam (220 gpm)",
+        "Kerapatan 130 Micron / 120 Mesh"
+      ]
     },
     {
       "name": "Azud Disc Filter Helix System",
       "image": "/images/products/azud-disc-filter-helix-system.png",
       "desc": "Sistem filtrasi cakram manual berpaten AZUD HELIX (Made in Spain) untuk keamanan filtrasi maksimum.",
-      "variants": ["Max Pressure 10 bar / 145 psi", "Flowrate 50 m³/jam (220 gpm)", "Kerapatan 130 Micron / 120 Mesh"]
+      "variants": [
+        "Max Pressure 10 bar / 145 psi",
+        "Flowrate 50 m³/jam (220 gpm)",
+        "Kerapatan 130 Micron / 120 Mesh"
+      ]
     },
     {
       "name": "Azud Sprint Drip Tape 16 mm",
       "image": "/images/products/azud-sprint-drip-tape-16-mm.png",
       "desc": "Selang irigasi tetes dinding tipis dengan labirin anti-sedimentasi untuk keseragaman irigasi dan perlindungan dari penyumbatan.",
-      "variants": ["Diameter 16 mm", "Labirin anti-sedimentasi", "Tahan tekanan kerja tinggi"]
+      "variants": [
+        "Diameter 16 mm",
+        "Labirin anti-sedimentasi",
+        "Tahan tekanan kerja tinggi"
+      ]
     },
     {
       "name": "Azud Drip 16 mm",
       "image": "/images/products/azud-drip-16-mm.png",
       "desc": "Selang PE 16 mm untuk pompa tekanan tinggi yang kuat dan tahan bahan kimia, ideal untuk fertigasi hidroponik.",
-      "variants": ["Diameter 16 mm, tebal 1,6 mm", "Warna hitam", "1 Roll = 400 meter"]
+      "variants": [
+        "Diameter 16 mm, tebal 1,6 mm",
+        "Warna hitam",
+        "1 Roll = 400 meter"
+      ]
     },
     {
       "name": "Shadenet",
       "image": "/images/products/shadenet.png",
       "desc": "Jaring rajut pelindung tanaman dari sinar matahari berlebih dan gangguan hama untuk perkebunan, pertanian, dan tanaman hias.",
-      "variants": ["Benang monofilamen & flat", "Mengurangi intensitas matahari", "Cocok untuk greenhouse & lahan terbuka"]
+      "variants": [
+        "Benang monofilamen & flat",
+        "Mengurangi intensitas matahari",
+        "Cocok untuk greenhouse & lahan terbuka"
+      ]
     },
     {
       "name": "Spring Clip Trinog",
       "image": "/images/products/spring-clip-trinog.png",
       "desc": "Kawat penjepit khusus untuk memasang plastik UV atau paranet pada rangka greenhouse agar rapi dan kuat.",
-      "variants": ["Panjang 2 meter per batang", "Pemasangan cepat & kencang", "Kompatibel dengan Aluminium Profile"]
+      "variants": [
+        "Panjang 2 meter per batang",
+        "Pemasangan cepat & kencang",
+        "Kompatibel dengan Aluminium Profile"
+      ]
     },
     {
       "name": "Alumunium Profile Trinog",
       "image": "/images/products/alumunium-profile-trinog.png",
       "desc": "Profil aluminium dudukan spring clip untuk menjepit plastik UV atau paranet pada pembangunan rangka greenhouse.",
-      "variants": ["Panjang 4 meter per batang", "Material aluminium kokoh", "Digunakan bersama Spring Clip Trinog"]
+      "variants": [
+        "Panjang 4 meter per batang",
+        "Material aluminium kokoh",
+        "Digunakan bersama Spring Clip Trinog"
+      ]
     },
     {
       "name": "Plastik UV AT Film",
       "image": "/images/products/plastik-uv-at-film.png",
       "desc": "Film rumah kaca 6-mil super jernih dan tahan lama (4 tahun) dengan transmisi cahaya optimal serta fitur kompatibilitas lebah.",
-      "variants": ["Ketahanan 4 tahun (6-mil)", "Tersedia opsi opasitas putih 55%", "Lebar 16 ft (4,87 m) – 40 ft (12,19 m)"]
+      "variants": [
+        "Ketahanan 4 tahun (6-mil)",
+        "Tersedia opsi opasitas putih 55%",
+        "Lebar 16 ft (4,87 m) – 40 ft (12,19 m)"
+      ]
+    }
+  ],
+  "news": [
+    {
+      "date": "Desember 2026",
+      "category": "Kehutanan",
+      "title": "Penanaman Tahap Awal Program Rehabilitasi Lahan Hijau",
+      "summary": "Tim lapangan menyelesaikan survei tanah dan penanaman bibit pionir pada blok prioritas."
+    },
+    {
+      "date": "November 2026",
+      "category": "Produk",
+      "title": "Ketersediaan Stok Rumput Zoysia & Bibit Peneduh Siap Tanam",
+      "summary": "Pasokan bibit unggul dan rumput lapangan kini tersedia untuk proyek lanskap dan kawasan industri."
+    },
+    {
+      "date": "Oktober 2026",
+      "category": "Lanskap",
+      "title": "Optimalisasi Sistem Irigasi Tetes untuk Kawasan Komersial",
+      "summary": "Penerapan sistem irigasi otomatis membantu efisiensi penggunaan air sekaligus menjaga kesegaran taman."
     }
   ],
   "projects": [
@@ -254,63 +372,64 @@
       "result": "Pembangunan infrastruktur sipil pendukung sistem pertanian modern seperti rumah, jembatan, box culvert, gudang, dan drainase."
     }
   ],
-  "clients": ["Mitra Contoh A", "Mitra Contoh B", "Mitra Contoh C", "Mitra Contoh D"],
-  "testimonials": [
-    { "quote": "Contoh testimoni: pekerjaan dijadwalkan jelas dan dilaporkan rutin.", "by": "Nama Klien, Perusahaan A" },
-    { "quote": "Contoh testimoni: tim tanggap terhadap kondisi di lapangan.", "by": "Nama Klien, Perusahaan B" }
+  "vision": "Menjadi mitra tepercaya dalam pengelolaan lahan hijau yang produktif dan lestari di Indonesia.",
+  "missions": [
+    "Memberi solusi sesuai kondisi lahan.",
+    "Bekerja aman, terukur, dan ramah lingkungan.",
+    "Membangun kemitraan jangka panjang."
   ],
-  "showcaseSlides": [
+  "values": [
+    "Integritas",
+    "Ketelitian",
+    "Kelestarian",
+    "Kemitraan"
+  ],
+  "usps": [
     {
-      "title": "Kehutanan & Rehabilitasi Lahan",
-      "tag": "Layanan Utama",
-      "desc": "Pengembangan hutan tanaman, pembibitan, hingga pemeliharaan tegakan secara terukur.",
-      "image": "/images/showcase-kehutanan.svg",
-      "to": "/layanan",
-      "cta": "Lihat Layanan"
+      "title": "Satu mitra, banyak keahlian",
+      "text": "Dari hutan tanaman hingga lapangan golf dalam satu koordinasi."
     },
     {
-      "title": "Lanskap & Kawasan Rekreasi",
-      "tag": "Layanan & Material",
-      "desc": "Perancangan dan pembangunan taman komersial, kawasan industri, serta ruang terbuka hijau.",
-      "image": "/images/showcase-lanskap.jpg",
-      "to": "/layanan",
-      "cta": "Lihat Layanan"
+      "title": "Berbasis survei lapangan",
+      "text": "Rekomendasi disusun dari kondisi tanah, air, dan iklim setempat."
     },
     {
-      "title": "Rumput & Lapangan Golf",
-      "tag": "Produk & Konstruksi",
-      "desc": "Penyediaan rumput Zoysia dan Bermuda, drainase, serta perawatan green dan fairway.",
-      "image": "/images/showcase-golf.jpg",
-      "to": "/produk",
-      "cta": "Lihat Produk"
-    },
-    {
-      "title": "Bibit Unggul & Hortikultura",
-      "tag": "Katalog Produk",
-      "desc": "Bibit pohon keras, buah, tanaman hias, serta pupuk dan sistem irigasi terpadu.",
-      "image": "/images/showcase-pembibitan.svg",
-      "to": "/produk",
-      "cta": "Lihat Produk"
+      "title": "Laporan berkala",
+      "text": "Progres pekerjaan terdokumentasi dan mudah dipantau."
     }
   ],
-  "news": [
+  "team": [
     {
-      "date": "Desember 2026",
-      "category": "Kehutanan",
-      "title": "Penanaman Tahap Awal Program Rehabilitasi Lahan Hijau",
-      "summary": "Tim lapangan menyelesaikan survei tanah dan penanaman bibit pionir pada blok prioritas."
+      "role": "Direktur Utama",
+      "text": "Arah perusahaan dan kemitraan"
     },
     {
-      "date": "November 2026",
-      "category": "Produk",
-      "title": "Ketersediaan Stok Rumput Zoysia & Bibit Peneduh Siap Tanam",
-      "summary": "Pasokan bibit unggul dan rumput lapangan kini tersedia untuk proyek lanskap dan kawasan industri."
+      "role": "Manajer Operasional",
+      "text": "Pelaksanaan proyek dan mutu"
     },
     {
-      "date": "Oktober 2026",
-      "category": "Lanskap",
-      "title": "Optimalisasi Sistem Irigasi Tetes untuk Kawasan Komersial",
-      "summary": "Penerapan sistem irigasi otomatis membantu efisiensi penggunaan air sekaligus menjaga kesegaran taman."
+      "role": "Ahli Agronomi & Kehutanan",
+      "text": "Kajian teknis lahan"
+    },
+    {
+      "role": "Arsitek Lanskap",
+      "text": "Perancangan ruang hijau"
+    }
+  ],
+  "clients": [
+    "Rizki Mubarok",
+    "dzaki fadhurrahman",
+    "Muhammad adam asyrofi",
+    "Fikri Nur Iksan Septiadi"
+  ],
+  "testimonials": [
+    {
+      "quote": "wow",
+      "by": "ajam"
+    },
+    {
+      "quote": "keren",
+      "by": "jaki"
     }
   ]
 }
