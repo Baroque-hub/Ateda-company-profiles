@@ -36,12 +36,60 @@
     { "role": "Arsitek Lanskap", "text": "Perancangan ruang hijau" }
   ],
   "services": [
-    { "name": "Kehutanan", "desc": "Pengembangan dan pemeliharaan hutan tanaman serta rehabilitasi lahan.", "scope": ["Inventarisasi tegakan", "Pembibitan dan penanaman", "Pemeliharaan"] },
-    { "name": "Pertanian & Hortikultura", "desc": "Pendampingan budidaya tanaman pangan, buah, sayur, dan tanaman hias.", "scope": ["Analisis tanah", "Sistem irigasi", "Pengendalian hama terpadu"] },
-    { "name": "Perkebunan", "desc": "Pembukaan, penanaman, dan perawatan kebun secara terencana.", "scope": ["Studi kesesuaian lahan", "Penanaman", "Pemupukan"] },
-    { "name": "Lanskap", "desc": "Desain dan pembangunan taman untuk kawasan komersial, industri, dan hunian.", "scope": ["Desain", "Konstruksi taman", "Perawatan rutin"] },
-    { "name": "Lapangan Golf", "desc": "Konstruksi dan pemeliharaan rumput serta area permainan.", "scope": ["Pembentukan lahan dan drainase", "Penanaman rumput", "Perawatan green dan fairway"] },
-    { "name": "Pusat Rekreasi", "desc": "Perencanaan dan penataan kawasan rekreasi luar ruang.", "scope": ["Masterplan", "Penataan kawasan", "Fasilitas pendukung"] }
+    {
+      "name": "Instalasi Greenhouse & Shade House",
+      "desc": "Perancangan dan pembangunan greenhouse komersial, riset, shade house, hingga aksesori pengendali iklim mikro.",
+      "scope": [
+        "Commercial Green House (Tropical, Tunnel Double Roof, Saw Tooth, Piggy Back)",
+        "Research Green House (Glass & Polycarbonate) dan Shade House (Flat & Tunnel)",
+        "Aksesori Greenhouse (electric fan heater, cooling & humidifying system)"
+      ]
+    },
+    {
+      "name": "Watering & Irrigation System",
+      "desc": "Sistem pengairan terintegrasi dan presisi untuk pembibitan kelapa sawit, perkebunan, dan hortikultura.",
+      "scope": [
+        "Misting System, Small Spray, Spray & Sprinkle System",
+        "Oil Palm Main Nursery (Overhead Sprinkle, Sumisansui Mark II, Sub-Surface Drip)",
+        "Drip Irrigation System (Driptape, Dripline, Drip Stick) & Irrigation Boom"
+      ]
+    },
+    {
+      "name": "Civil Work & Infrastruktur",
+      "desc": "Pekerjaan konstruksi sipil yang terjamin mutunya untuk mendukung fasilitas pertanian dan perkebunan modern.",
+      "scope": [
+        "Housing & Warehouse",
+        "Bridge & Box Culvert",
+        "Drainage & infrastruktur pendukung kawasan"
+      ]
+    },
+    {
+      "name": "Supply Material & Perlengkapan Pertanian",
+      "desc": "Pengadaan menyeluruh sarana produksi pertanian, irigasi, dan pembibitan dengan pasokan yang kontinu.",
+      "scope": [
+        "Hormone, Fertilizer, Chemical & Cover Crop",
+        "Pump & Engine Set, Pipe & Fittings",
+        "Seed, Seedling Production, Tubes, Trays & Benches"
+      ]
+    },
+    {
+      "name": "After Sales Services & Training",
+      "desc": "Pendampingan pasca pembangunan dan pelatihan operasional pembibitan untuk memastikan performa jangka panjang.",
+      "scope": [
+        "Basic Nursery Training",
+        "Advance Nursery Training",
+        "Layanan purna jual & perawatan instalasi"
+      ]
+    },
+    {
+      "name": "Landscape & Recreation Centre",
+      "desc": "Perancangan, pembangunan, dan pemeliharaan ruang terbuka hijau, taman komersial, serta pusat rekreasi.",
+      "scope": [
+        "Desain & konstruksi lanskap",
+        "Penataan kawasan rekreasi & lapangan",
+        "Perawatan area hijau berkelanjutan"
+      ]
+    }
   ],
   "products": [
     {
@@ -160,11 +208,51 @@
     }
   ],
   "projects": [
-    { "title": "Rehabilitasi Lahan Bekas Tambang", "category": "Kehutanan", "result": "Penanaman tanaman pionir dan pemeliharaan bertahap." },
-    { "title": "Kebun Buah Terpadu", "category": "Perkebunan", "result": "Tata blok tanam dan jaringan irigasi." },
-    { "title": "Taman Kawasan Industri", "category": "Lanskap", "result": "Desain, penanaman, dan perawatan area hijau." },
-    { "title": "Renovasi Fairway", "category": "Lapangan Golf", "result": "Perbaikan drainase dan penanaman ulang rumput." },
-    { "title": "Area Rekreasi Keluarga", "category": "Lanskap", "result": "Penataan jalur pejalan kaki dan taman tematik." }
+    {
+      "title": "Greenhouse Project",
+      "category": "Greenhouse & Nursery",
+      "result": "Bangunan rangka hot-dip galvanis prefabrikasi (umur 10–15 tahun) berlapis shadenet & Plastik UV dengan Misting System otomatis."
+    },
+    {
+      "title": "Shading House Project",
+      "category": "Greenhouse & Nursery",
+      "result": "Bangunan jaring penaung (intensitas 30%–90%) lengkap dengan sarana penyiraman dan drainase untuk perlindungan bibit."
+    },
+    {
+      "title": "U-Benches Project (T-Rail)",
+      "category": "Greenhouse & Nursery",
+      "result": "Meja pot tray persemaian berpenopang U dan rel T rangka galvanis prefabrikasi anti-korosi untuk pembibitan skala besar."
+    },
+    {
+      "title": "Aeroponik Project",
+      "category": "Hidroponik & Aeroponik",
+      "result": "Sistem tanam tanpa tanah dengan pengabutan larutan hara langsung ke akar menggunakan meja styrofoam dan rangka galvanis."
+    },
+    {
+      "title": "Sandbed / Seedbed Project",
+      "category": "Greenhouse & Nursery",
+      "result": "Wadah persemaian rangka besi hollow galvanis, growing container, atau pasangan bata plester aci yang tahan lebih dari 10 tahun."
+    },
+    {
+      "title": "Irrigation Project",
+      "category": "Irigasi & Fertigasi",
+      "result": "Instalasi sprinkler, nozzle kabut, boom spray irrigation system, dan selang Sumisansui Mark II untuk pembibitan kelapa sawit & perkebunan."
+    },
+    {
+      "title": "Drip Emmiter Project",
+      "category": "Irigasi & Fertigasi",
+      "result": "Sistem irigasi tetes beragam tipe, ukuran, dan jarak emiter untuk keseragaman aplikasi air serta penghematan energi."
+    },
+    {
+      "title": "Fertigation & Filtration Project",
+      "category": "Irigasi & Fertigasi",
+      "result": "Instalasi filtrasi air, sistem fertigasi, dan valve otomatis yang dapat dikontrol kapan saja melalui aplikasi (APP)."
+    },
+    {
+      "title": "Civil Project",
+      "category": "Konstruksi & Sipil",
+      "result": "Pembangunan infrastruktur sipil pendukung sistem pertanian modern seperti rumah, jembatan, box culvert, gudang, dan drainase."
+    }
   ],
   "clients": ["Mitra Contoh A", "Mitra Contoh B", "Mitra Contoh C", "Mitra Contoh D"],
   "testimonials": [
