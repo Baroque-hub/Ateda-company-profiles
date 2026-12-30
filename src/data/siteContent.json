@@ -1,0 +1,120 @@
+{
+  "company": {
+    "name": "PT Mitra Atedaselaras",
+    "motto": "Mitra Membangun",
+    "headline": "Mitra Anda mengelola lahan hijau yang produktif dan terawat",
+    "sub": "Layanan kehutanan, pertanian, perkebunan, lanskap, lapangan golf, dan pusat rekreasi.",
+    "about": "PT Mitra Atedaselaras mendampingi pemilik dan pengelola lahan sejak tahap perencanaan, pelaksanaan, hingga pemeliharaan.",
+    "phone": "+62 812-0000-0000",
+    "whatsapp": "6281200000000",
+    "waMessage": "Halo PT Mitra Atedaselaras, saya ingin berkonsultasi.",
+    "email": "info@contoh.co.id",
+    "address": "Jl. Contoh Raya No. 10, Jakarta",
+    "mapQuery": "Jakarta, Indonesia",
+    "hours": "Senin–Jumat, 08.00–17.00 WIB",
+    "socials": [
+      { "label": "Instagram", "url": "https://instagram.com/" },
+      { "label": "LinkedIn", "url": "https://linkedin.com/" }
+    ]
+  },
+  "vision": "Menjadi mitra tepercaya dalam pengelolaan lahan hijau yang produktif dan lestari di Indonesia.",
+  "missions": [
+    "Memberi solusi sesuai kondisi lahan.",
+    "Bekerja aman, terukur, dan ramah lingkungan.",
+    "Membangun kemitraan jangka panjang."
+  ],
+  "values": ["Integritas", "Ketelitian", "Kelestarian", "Kemitraan"],
+  "usps": [
+    { "title": "Satu mitra, banyak keahlian", "text": "Dari hutan tanaman hingga lapangan golf dalam satu koordinasi." },
+    { "title": "Berbasis survei lapangan", "text": "Rekomendasi disusun dari kondisi tanah, air, dan iklim setempat." },
+    { "title": "Laporan berkala", "text": "Progres pekerjaan terdokumentasi dan mudah dipantau." }
+  ],
+  "team": [
+    { "role": "Direktur Utama", "text": "Arah perusahaan dan kemitraan" },
+    { "role": "Manajer Operasional", "text": "Pelaksanaan proyek dan mutu" },
+    { "role": "Ahli Agronomi & Kehutanan", "text": "Kajian teknis lahan" },
+    { "role": "Arsitek Lanskap", "text": "Perancangan ruang hijau" }
+  ],
+  "services": [
+    { "name": "Kehutanan", "desc": "Pengembangan dan pemeliharaan hutan tanaman serta rehabilitasi lahan.", "scope": ["Inventarisasi tegakan", "Pembibitan dan penanaman", "Pemeliharaan"] },
+    { "name": "Pertanian & Hortikultura", "desc": "Pendampingan budidaya tanaman pangan, buah, sayur, dan tanaman hias.", "scope": ["Analisis tanah", "Sistem irigasi", "Pengendalian hama terpadu"] },
+    { "name": "Perkebunan", "desc": "Pembukaan, penanaman, dan perawatan kebun secara terencana.", "scope": ["Studi kesesuaian lahan", "Penanaman", "Pemupukan"] },
+    { "name": "Lanskap", "desc": "Desain dan pembangunan taman untuk kawasan komersial, industri, dan hunian.", "scope": ["Desain", "Konstruksi taman", "Perawatan rutin"] },
+    { "name": "Lapangan Golf", "desc": "Konstruksi dan pemeliharaan rumput serta area permainan.", "scope": ["Pembentukan lahan dan drainase", "Penanaman rumput", "Perawatan green dan fairway"] },
+    { "name": "Pusat Rekreasi", "desc": "Perencanaan dan penataan kawasan rekreasi luar ruang.", "scope": ["Masterplan", "Penataan kawasan", "Fasilitas pendukung"] }
+  ],
+  "products": [
+    { "name": "Bibit & Benih Unggul", "desc": "Penyediaan bibit tanaman kehutanan, buah, hortikultura, dan tanaman hias siap tanam.", "variants": ["Bibit pohon keras & pionir", "Bibit buah & hortikultura", "Tanaman hias & peneduh"] },
+    { "name": "Rumput Lapangan & Lanskap", "desc": "Rumput berkualitas untuk taman, area komersial, hingga lapangan golf.", "variants": ["Bermuda & Zoysia", "Rumput Gajah Mini", "Rumput khusus green & fairway"] },
+    { "name": "Pupuk & Media Tanam", "desc": "Nutrisi dan pembenah tanah untuk mendukung pertumbuhan tanaman optimal.", "variants": ["Pupuk organik & kompos", "Media tanam siap pakai", "Mikoriza & pembenah tanah"] },
+    { "name": "Sistem Irigasi & Drainase", "desc": "Komponen pengairan dan pengelolaan air untuk kebun, taman, dan lapangan.", "variants": ["Sprinkler otomatis", "Sistem irigasi tetes (drip)", "Pipa & komponen drainase"] },
+    { "name": "Perlengkapan Perawatan Lahan", "desc": "Peralatan kerja untuk pemeliharaan rumput, pemangkasan, dan operasional taman.", "variants": ["Mesin potong rumput", "Alat pangkas & semprot", "Perlengkapan keselamatan kerja"] },
+    { "name": "Material Hardscape & Taman", "desc": "Elemen pendukung penataan kawasan hijau dan area rekreasi luar ruang.", "variants": ["Batu alam & stepping stone", "Paving ramah lingkungan", "Bangku & penanda kawasan"] }
+  ],
+  "projects": [
+    { "title": "Rehabilitasi Lahan Bekas Tambang", "category": "Kehutanan", "result": "Penanaman tanaman pionir dan pemeliharaan bertahap." },
+    { "title": "Kebun Buah Terpadu", "category": "Perkebunan", "result": "Tata blok tanam dan jaringan irigasi." },
+    { "title": "Taman Kawasan Industri", "category": "Lanskap", "result": "Desain, penanaman, dan perawatan area hijau." },
+    { "title": "Renovasi Fairway", "category": "Lapangan Golf", "result": "Perbaikan drainase dan penanaman ulang rumput." },
+    { "title": "Area Rekreasi Keluarga", "category": "Lanskap", "result": "Penataan jalur pejalan kaki dan taman tematik." }
+  ],
+  "clients": ["Mitra Contoh A", "Mitra Contoh B", "Mitra Contoh C", "Mitra Contoh D"],
+  "testimonials": [
+    { "quote": "Contoh testimoni: pekerjaan dijadwalkan jelas dan dilaporkan rutin.", "by": "Nama Klien, Perusahaan A" },
+    { "quote": "Contoh testimoni: tim tanggap terhadap kondisi di lapangan.", "by": "Nama Klien, Perusahaan B" }
+  ],
+  "showcaseSlides": [
+    {
+      "title": "Kehutanan & Rehabilitasi Lahan",
+      "tag": "Layanan Utama",
+      "desc": "Pengembangan hutan tanaman, pembibitan, hingga pemeliharaan tegakan secara terukur.",
+      "image": "images/showcase-kehutanan.svg",
+      "to": "/layanan",
+      "cta": "Lihat Layanan"
+    },
+    {
+      "title": "Lanskap & Kawasan Rekreasi",
+      "tag": "Layanan & Material",
+      "desc": "Perancangan dan pembangunan taman komersial, kawasan industri, serta ruang terbuka hijau.",
+      "image": "images/showcase-lanskap.jpg",
+      "to": "/layanan",
+      "cta": "Lihat Layanan"
+    },
+    {
+      "title": "Rumput & Lapangan Golf",
+      "tag": "Produk & Konstruksi",
+      "desc": "Penyediaan rumput Zoysia dan Bermuda, drainase, serta perawatan green dan fairway.",
+      "image": "images/showcase-golf.jpg",
+      "to": "/produk",
+      "cta": "Lihat Produk"
+    },
+    {
+      "title": "Bibit Unggul & Hortikultura",
+      "tag": "Katalog Produk",
+      "desc": "Bibit pohon keras, buah, tanaman hias, serta pupuk dan sistem irigasi terpadu.",
+      "image": "images/showcase-pembibitan.svg",
+      "to": "/produk",
+      "cta": "Lihat Produk"
+    }
+  ],
+  "news": [
+    {
+      "date": "Desember 2026",
+      "category": "Kehutanan",
+      "title": "Penanaman Tahap Awal Program Rehabilitasi Lahan Hijau",
+      "summary": "Tim lapangan menyelesaikan survei tanah dan penanaman bibit pionir pada blok prioritas."
+    },
+    {
+      "date": "November 2026",
+      "category": "Produk",
+      "title": "Ketersediaan Stok Rumput Zoysia & Bibit Peneduh Siap Tanam",
+      "summary": "Pasokan bibit unggul dan rumput lapangan kini tersedia untuk proyek lanskap dan kawasan industri."
+    },
+    {
+      "date": "Oktober 2026",
+      "category": "Lanskap",
+      "title": "Optimalisasi Sistem Irigasi Tetes untuk Kawasan Komersial",
+      "summary": "Penerapan sistem irigasi otomatis membantu efisiensi penggunaan air sekaligus menjaga kesegaran taman."
+    }
+  ]
+}

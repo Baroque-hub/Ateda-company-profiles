@@ -1,0 +1,110 @@
+backend:
+  name: github
+  repo: Baroque-hub/Ateda-company-profiles
+  branch: main
+
+media_folder: public/images
+public_folder: images
+
+collections:
+  - name: site
+    label: Konten Website
+    files:
+      - name: content
+        label: Data Perusahaan, Layanan, Produk & Berita
+        file: src/data/siteContent.json
+        fields:
+          - label: Profil Perusahaan
+            name: company
+            widget: object
+            fields:
+              - { label: Nama Perusahaan, name: name, widget: string }
+              - { label: Motto, name: motto, widget: string }
+              - { label: Headline Hero, name: headline, widget: string }
+              - { label: Sub-headline Hero, name: sub, widget: text }
+              - { label: Tentang Perusahaan, name: about, widget: text }
+              - { label: Telepon, name: phone, widget: string }
+              - { label: Nomor WhatsApp (tanpa +), name: whatsapp, widget: string }
+              - { label: Pesan Default WhatsApp, name: waMessage, widget: string }
+              - { label: Email, name: email, widget: string }
+              - { label: Alamat, name: address, widget: text }
+              - { label: Query Peta Google Maps, name: mapQuery, widget: string }
+              - { label: Jam Operasional, name: hours, widget: string }
+              - label: Media Sosial
+                name: socials
+                widget: list
+                fields:
+                  - { label: Nama Platform, name: label, widget: string }
+                  - { label: URL, name: url, widget: string }
+          - label: Sorotan Slider (Auto-Slide)
+            name: showcaseSlides
+            widget: list
+            fields:
+              - { label: Judul, name: title, widget: string }
+              - { label: Label Tag, name: tag, widget: string }
+              - { label: Deskripsi, name: desc, widget: text }
+              - { label: Foto, name: image, widget: image }
+              - { label: Link Tujuan, name: to, widget: select, options: ["/layanan", "/produk", "/portofolio", "/kontak"] }
+              - { label: Teks Tombol, name: cta, widget: string }
+          - label: Layanan
+            name: services
+            widget: list
+            fields:
+              - { label: Nama Layanan, name: name, widget: string }
+              - { label: Deskripsi, name: desc, widget: text }
+              - { label: Ruang Lingkup, name: scope, widget: list, field: { label: Item, name: item, widget: string } }
+          - label: Produk
+            name: products
+            widget: list
+            fields:
+              - { label: Nama Produk, name: name, widget: string }
+              - { label: Deskripsi, name: desc, widget: text }
+              - { label: Varian / Spesifikasi, name: variants, widget: list, field: { label: Varian, name: item, widget: string } }
+          - label: Berita & Kegiatan
+            name: news
+            widget: list
+            fields:
+              - { label: Tanggal, name: date, widget: string }
+              - { label: Kategori, name: category, widget: string }
+              - { label: Judul Berita, name: title, widget: string }
+              - { label: Ringkasan, name: summary, widget: text }
+          - label: Portofolio Proyek
+            name: projects
+            widget: list
+            fields:
+              - { label: Judul Proyek, name: title, widget: string }
+              - { label: Kategori, name: category, widget: string }
+              - { label: Hasil, name: result, widget: text }
+          - label: Visi
+            name: vision
+            widget: text
+          - label: Misi
+            name: missions
+            widget: list
+            field: { label: Misi, name: item, widget: string }
+          - label: Nilai Perusahaan
+            name: values
+            widget: list
+            field: { label: Nilai, name: item, widget: string }
+          - label: Keunggulan (USP)
+            name: usps
+            widget: list
+            fields:
+              - { label: Judul, name: title, widget: string }
+              - { label: Deskripsi, name: text, widget: text }
+          - label: Tim Inti
+            name: team
+            widget: list
+            fields:
+              - { label: Jabatan, name: role, widget: string }
+              - { label: Deskripsi, name: text, widget: string }
+          - label: Klien & Mitra
+            name: clients
+            widget: list
+            field: { label: Nama Klien, name: item, widget: string }
+          - label: Testimoni
+            name: testimonials
+            widget: list
+            fields:
+              - { label: Kutipan, name: quote, widget: text }
+              - { label: Pemberi Testimoni, name: by, widget: string }

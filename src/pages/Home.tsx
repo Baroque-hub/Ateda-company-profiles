@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
-import { company, services, products, usps, clients, testimonials } from "../data/companyData";
+import { company, services, products, news, usps, clients, testimonials } from "../data/companyData";
 import { Section, Card, Grid } from "../components/ui";
+import ShowcaseSlider from "../components/ShowcaseSlider";
 
 export default function Home() {
   return (<>
@@ -12,8 +13,21 @@ export default function Home() {
         <div className="flex flex-wrap gap-3"><Link to="/kontak" className="btn">Hubungi Kami</Link><Link to="/layanan" className="btn-alt">Lihat Layanan</Link><Link to="/produk" className="btn-alt">Lihat Produk</Link></div>
       </div>
     </section>
-    <Section title="Layanan utama"><Grid>{services.map(s => <Card key={s.name} title={s.name}><p>{s.desc}</p></Card>)}</Grid></Section>
-    <Section title="Produk unggulan" tint><Grid>{products.map(p => <Card key={p.name} title={p.name}><p>{p.desc}</p></Card>)}</Grid></Section>
+    <Section title="Sorotan Layanan & Produk">
+      <ShowcaseSlider />
+    </Section>
+    <Section title="Layanan utama" tint><Grid>{services.map(s => <Card key={s.name} title={s.name}><p>{s.desc}</p></Card>)}</Grid></Section>
+    <Section title="Produk unggulan"><Grid>{products.map(p => <Card key={p.name} title={p.name}><p>{p.desc}</p></Card>)}</Grid></Section>
+    <Section title="Berita & Kegiatan Terbaru" tint>
+      <Grid>
+        {news.map(item => (
+          <Card key={item.title} title={item.title}>
+            <p className="text-xs font-semibold uppercase tracking-wide text-hijau">{item.category} • {item.date}</p>
+            <p>{item.summary}</p>
+          </Card>
+        ))}
+      </Grid>
+    </Section>
     <Section title="Mengapa memilih kami"><Grid>{usps.map(u => <Card key={u.title} title={u.title}><p>{u.text}</p></Card>)}</Grid></Section>
     <Section title="Klien dan mitra" tint>
       <ul className="grid grid-cols-2 gap-4 md:grid-cols-4">{clients.map(c => <li key={c} className="rounded-lg border border-dashed border-slate-400 bg-white p-6 text-center font-semibold text-slate-600 transition-all duration-300 hover:-translate-y-0.5 hover:border-hijau hover:shadow-sm">{c}</li>)}</ul>
