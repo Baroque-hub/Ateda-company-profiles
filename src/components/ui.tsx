@@ -1,0 +1,15 @@
+import type { ReactNode } from "react";
+export const Section = ({ title, children, tint }: { title: string; children: ReactNode; tint?: boolean }) => (
+  <section className={tint ? "bg-green-50 py-14" : "py-14"}>
+    <div className="wrap"><h2 className="mb-8 text-3xl font-bold text-slate-900">{title}</h2>{children}</div>
+  </section>
+);
+export const Card = ({ title, children }: { title: string; children?: ReactNode }) => (
+  <article className="flex flex-col justify-between rounded-xl border-t-4 border-hijau bg-white p-6 shadow-sm ring-1 ring-slate-200 transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-md">
+    <div>
+      <h3 className="mb-2 text-lg font-bold">{title}</h3>
+      <div className="space-y-3 text-slate-700">{children}</div>
+    </div>
+  </article>
+);
+export const Grid = ({ children }: { children: ReactNode }) => <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{children}</div>;
