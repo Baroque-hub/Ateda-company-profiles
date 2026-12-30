@@ -1,10 +1,11 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { showcaseSlides } from "../data/companyData";
 
 export default function ShowcaseSlider() {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
+  const touchStartX = useRef<number | null>(null);
   const total = showcaseSlides.length;
 
   useEffect(() => {
@@ -21,22 +22,30 @@ export default function ShowcaseSlider() {
       className="relative overflow-hidden rounded-2xl bg-slate-900 shadow-lg ring-1 ring-slate-200"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
+      onTouchStart={e => { touchStartX.current = e.touches[0].clientX; }}
+      onTouchEnd={e => {
+        if (touchStartX.current === null) return;
+        const diff = touchStartX.current - e.changedTouches[0].clientX;
+        if (diff > 40) next();
+        else if (diff < -40) prev();
+        touchStartX.current = null;
+      }}
     >
       <div
         className="flex transition-transform duration-700 ease-out"
         style={{ transform: `translateX(-${index * 100}%)` }}
       >
         {showcaseSlides.map(slide => (
-          <div key={slide.title} className="relative h-[340px] w-full shrink-0 md:h-[440px]">
+          <div key={slide.title} className="relative h-[380px] w-full shrink-0 sm:h-[420px] md:h-[460px]">
             <img src={slide.image.startsWith("/") ? slide.image.slice(1) : slide.image} alt={slide.title} className="h-full w-full object-cover" />
-            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-900/40 to-transparent" />
-            <div className="absolute inset-x-0 bottom-0 p-6 text-white md:p-10">
+            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-900/50 to-transparent" />
+            <div className="absolute inset-x-0 bottom-0 p-5 pb-12 text-white sm:p-8 md:p-10">
               <span className="inline-block rounded-full bg-hijau px-3 py-1 text-xs font-semibold uppercase tracking-wide text-white">
                 {slide.tag}
               </span>
-              <h3 className="mt-3 text-2xl font-bold md:text-3xl">{slide.title}</h3>
-              <p className="mt-2 max-w-2xl text-sm text-slate-200 md:text-base">{slide.desc}</p>
-              <Link to={slide.to} className="btn mt-4">{slide.cta}</Link>
+              <h3 className="mt-2.5 text-xl font-bold sm:mt-3 sm:text-2xl md:text-3xl">{slide.title}</h3>
+              <p className="mt-1.5 line-clamp-2 max-w-2xl text-sm text-slate-200 sm:mt-2 sm:line-clamp-none md:text-base">{slide.desc}</p>
+              <Link to={slide.to} className="btn mt-4 text-sm sm:text-base">{slide.cta}</Link>
             </div>
           </div>
         ))}
@@ -46,7 +55,7 @@ export default function ShowcaseSlider() {
         type="button"
         onClick={prev}
         aria-label="Slide sebelumnya"
-        className="absolute left-3 top-1/2 -translate-y-1/2 rounded-full bg-white/85 px-3 py-2 font-bold text-slate-900 shadow-md backdrop-blur-sm transition-all duration-200 hover:scale-110 hover:bg-white active:scale-95"
+        className="absolute left-2 top-1/3 -translate-y-1/2 rounded-full bg-white/85 px-3 py-1.5 font-bold text-slate-900 shadow-md backdrop-blur-sm transition-all duration-200 hover:scale-110 hover:bg-white active:scale-95 sm:left-3 sm:top-1/2 sm:py-2"
       >
         ‹
       </button>
@@ -54,12 +63,12 @@ export default function ShowcaseSlider() {
         type="button"
         onClick={next}
         aria-label="Slide berikutnya"
-        className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full bg-white/85 px-3 py-2 font-bold text-slate-900 shadow-md backdrop-blur-sm transition-all duration-200 hover:scale-110 hover:bg-white active:scale-95"
+        className="absolute right-2 top-1/3 -translate-y-1/2 rounded-full bg-white/85 px-3 py-1.5 font-bold text-slate-900 shadow-md backdrop-blur-sm transition-all duration-200 hover:scale-110 hover:bg-white active:scale-95 sm:right-3 sm:top-1/2 sm:py-2"
       >
         ›
       </button>
 
-      <div className="absolute bottom-4 right-6 flex gap-2">
+      <div className="absolute bottom-4 right-4 flex gap-2 sm:right-6">
         {showcaseSlides.map((s, i) => (
           <button
             key={s.title}

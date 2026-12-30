@@ -5,12 +5,12 @@ import ShowcaseSlider from "../components/ShowcaseSlider";
 
 export default function Home() {
   return (<>
-    <section className="border-b-8 border-hijau bg-green-50 py-16 md:py-24">
+    <section className="border-b-8 border-hijau bg-green-50 py-10 sm:py-16 md:py-24">
       <div className="wrap">
-        <p className="mb-3 text-2xl font-bold italic text-merah">{company.motto}</p>
-        <h1 className="max-w-3xl text-4xl font-bold leading-tight md:text-5xl">{company.headline}</h1>
-        <p className="my-6 max-w-xl text-lg text-slate-700">{company.sub}</p>
-        <div className="flex flex-wrap gap-3"><Link to="/kontak" className="btn">Hubungi Kami</Link><Link to="/layanan" className="btn-alt">Lihat Layanan</Link><Link to="/produk" className="btn-alt">Lihat Produk</Link></div>
+        <p className="mb-2 text-lg font-bold italic text-merah sm:mb-3 sm:text-2xl">{company.motto}</p>
+        <h1 className="max-w-3xl text-3xl font-bold leading-tight sm:text-4xl md:text-5xl">{company.headline}</h1>
+        <p className="my-4 max-w-xl text-base text-slate-700 sm:my-6 sm:text-lg">{company.sub}</p>
+        <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap"><Link to="/kontak" className="btn">Hubungi Kami</Link><Link to="/layanan" className="btn-alt">Lihat Layanan</Link><Link to="/produk" className="btn-alt">Lihat Produk</Link></div>
       </div>
     </section>
     <Section title="Sorotan Layanan & Produk">

@@ -73,11 +73,11 @@ export default function Contact() {
       <div className="grid gap-10 md:grid-cols-2">
         <form onSubmit={submit} noValidate className="space-y-4">
           {(Object.keys(labels) as Key[]).map(field)}
-          <button className="btn" disabled={sending}>{sending ? "Mengirim…" : "Kirim pesan"}</button>
+          <button className="btn w-full sm:w-auto" disabled={sending}>{sending ? "Mengirim…" : "Kirim pesan"}</button>
           <p role="status" className="font-semibold text-hijau">{status}</p>
         </form>
         <div className="space-y-3">
-          <iframe title="Peta lokasi kantor" loading="lazy" className="h-80 w-full border-0" src={`https://www.google.com/maps?q=${encodeURIComponent(company.mapQuery)}&output=embed`} />
+          <iframe title="Peta lokasi kantor" loading="lazy" className="h-64 w-full rounded-xl border-0 sm:h-80" src={`https://www.google.com/maps?q=${encodeURIComponent(company.mapQuery)}&output=embed`} />
           <p><b>Alamat:</b> {company.address}</p><p><b>Jam operasional:</b> {company.hours}</p>
         </div>
       </div>
