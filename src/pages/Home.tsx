@@ -17,7 +17,12 @@ export default function Home() {
       <ShowcaseSlider />
     </Section>
     <Section title="Layanan utama" tint><Grid>{services.map(s => <Card key={s.name} title={s.name}><p>{s.desc}</p></Card>)}</Grid></Section>
-    <Section title="Produk unggulan"><Grid>{products.map(p => <Card key={p.name} title={p.name}><p>{p.desc}</p></Card>)}</Grid></Section>
+    <Section title="Produk unggulan">
+      <Grid>{products.slice(0, 6).map(p => <Card key={p.name} title={p.name} image={p.image}><p>{p.desc}</p></Card>)}</Grid>
+      <div className="mt-8 text-center">
+        <Link to="/produk" className="btn">Lihat Semua Produk ({products.length})</Link>
+      </div>
+    </Section>
     <Section title="Berita & Kegiatan Terbaru" tint>
       <Grid>
         {news.map(item => (

@@ -58,6 +58,7 @@ collections:
             widget: list
             fields:
               - { label: Nama Produk, name: name, widget: string }
+              - { label: Foto Produk, name: image, widget: image }
               - { label: Deskripsi, name: desc, widget: text }
               - { label: Varian / Spesifikasi, name: variants, widget: list, field: { label: Varian, name: item, widget: string } }
           - label: Berita & Kegiatan

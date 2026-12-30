@@ -4,11 +4,23 @@ export const Section = ({ title, children, tint }: { title: string; children: Re
     <div className="wrap"><h2 className="mb-8 text-3xl font-bold text-slate-900">{title}</h2>{children}</div>
   </section>
 );
-export const Card = ({ title, children }: { title: string; children?: ReactNode }) => (
-  <article className="flex flex-col justify-between rounded-xl border-t-4 border-hijau bg-white p-6 shadow-sm ring-1 ring-slate-200 transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-md">
+export const Card = ({ title, image, imageAlt, children }: { title: string; image?: string; imageAlt?: string; children?: ReactNode }) => (
+  <article className="group flex flex-col justify-between overflow-hidden rounded-xl border-t-4 border-hijau bg-white shadow-sm ring-1 ring-slate-200 transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-md">
     <div>
-      <h3 className="mb-2 text-lg font-bold">{title}</h3>
-      <div className="space-y-3 text-slate-700">{children}</div>
+      {image && (
+        <div className="h-52 w-full overflow-hidden border-b border-slate-100 bg-white p-3">
+          <img
+            src={image}
+            alt={imageAlt ?? title}
+            loading="lazy"
+            className="h-full w-full object-contain transition-transform duration-500 ease-out group-hover:scale-105"
+          />
+        </div>
+      )}
+      <div className="p-6">
+        <h3 className="mb-2 text-lg font-bold">{title}</h3>
+        <div className="space-y-3 text-slate-700">{children}</div>
+      </div>
     </div>
   </article>
 );

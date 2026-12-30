@@ -44,12 +44,120 @@
     { "name": "Pusat Rekreasi", "desc": "Perencanaan dan penataan kawasan rekreasi luar ruang.", "scope": ["Masterplan", "Penataan kawasan", "Fasilitas pendukung"] }
   ],
   "products": [
-    { "name": "Bibit & Benih Unggul", "desc": "Penyediaan bibit tanaman kehutanan, buah, hortikultura, dan tanaman hias siap tanam.", "variants": ["Bibit pohon keras & pionir", "Bibit buah & hortikultura", "Tanaman hias & peneduh"] },
-    { "name": "Rumput Lapangan & Lanskap", "desc": "Rumput berkualitas untuk taman, area komersial, hingga lapangan golf.", "variants": ["Bermuda & Zoysia", "Rumput Gajah Mini", "Rumput khusus green & fairway"] },
-    { "name": "Pupuk & Media Tanam", "desc": "Nutrisi dan pembenah tanah untuk mendukung pertumbuhan tanaman optimal.", "variants": ["Pupuk organik & kompos", "Media tanam siap pakai", "Mikoriza & pembenah tanah"] },
-    { "name": "Sistem Irigasi & Drainase", "desc": "Komponen pengairan dan pengelolaan air untuk kebun, taman, dan lapangan.", "variants": ["Sprinkler otomatis", "Sistem irigasi tetes (drip)", "Pipa & komponen drainase"] },
-    { "name": "Perlengkapan Perawatan Lahan", "desc": "Peralatan kerja untuk pemeliharaan rumput, pemangkasan, dan operasional taman.", "variants": ["Mesin potong rumput", "Alat pangkas & semprot", "Perlengkapan keselamatan kerja"] },
-    { "name": "Material Hardscape & Taman", "desc": "Elemen pendukung penataan kawasan hijau dan area rekreasi luar ruang.", "variants": ["Batu alam & stepping stone", "Paving ramah lingkungan", "Bangku & penanda kawasan"] }
+    {
+      "name": "Automatic Fertigation System",
+      "image": "images/products/automatic-fertigation-system.jpg",
+      "desc": "Peralatan fertigasi multi-saluran otomatis berbasis teknologi injektor Venturi untuk pemberian nutrisi tanaman secara akurat dan efisien.",
+      "variants": ["Pemberian pupuk secara simultan", "Otonomi penuh irigasi & nutrisi", "Kontrol instalasi kapan saja via APP"]
+    },
+    {
+      "name": "AZUD Automatic Filter",
+      "image": "images/products/azud-automatic-filter.jpg",
+      "desc": "Solusi filtrasi air otomatis dengan pembersihan mandiri (self-cleaning) berteknologi cakram dan saringan untuk hemat air dan energi.",
+      "variants": ["Modularitas & kompatibilitas tinggi", "Sistem ringkas & mudah dipasang", "Perawatan mudah tanpa alat khusus"]
+    },
+    {
+      "name": "Sumisansui Mark II",
+      "image": "images/products/sumisansui-mark-ii.png",
+      "desc": "Selang irigasi polietilen khusus untuk penyiraman merata dengan tekanan kerja 0,2–0,8 kg/cm².",
+      "variants": ["Lebar tabung 50 mm", "Debit standar 130–480 cc/mnt·m", "Panjang 100 m/gulungan (5 gulungan)"]
+    },
+    {
+      "name": "Mini Wobler",
+      "image": "images/products/mini-wobler.png",
+      "desc": "Kepala kabut/sprinkler Senninger dengan aksi putar off-center untuk cakupan seragam pada tekanan rendah di pembibitan.",
+      "variants": ["Lemparan multi-level 10°", "Laju aliran 0,42–2,18 gpm", "Tekanan 15–25 psi (1/2\" NPT)"]
+    },
+    {
+      "name": "XH Wobler",
+      "image": "images/products/xh-wobler.png",
+      "desc": "Sprinkler berteknologi putar off-center dengan counter-balance untuk pola penyiraman seragam di area luas dan penguapan rendah.",
+      "variants": ["Model sudut tinggi & menengah", "Koneksi 3/4\" atau 1/2\" M NPT", "Nozel berkode warna tahan lama"]
+    },
+    {
+      "name": "Yamaho",
+      "image": "images/products/yamaho.png",
+      "desc": "Nozel penyemprot kipas datar berbantuan udara 110° dengan penyimpangan minimal untuk aplikasi volume rendah (25 L/1000 m²).",
+      "variants": ["Yamaho Blue (0,51–0,62 L/mnt)", "Yamaho Yellow (0,76–0,93 L/mnt)", "Yamaho Green (1,06–1,30 L/mnt)"]
+    },
+    {
+      "name": "Naan 7110",
+      "image": "images/products/naan-7110.png",
+      "desc": "Sprinkler modular dengan kopling bayonet untuk irigasi, perbanyakan tanaman, iklim mikro, rumah kaca, dan pembibitan.",
+      "variants": ["11 nozel berkode warna (23–333 L/jam)", "Tekanan kerja 1,5–3,0 bar", "Diameter basah 1,7–11,0 m + LPD"]
+    },
+    {
+      "name": "Irrigation Fittings",
+      "image": "images/products/irrigation-fittings.png",
+      "desc": "Aksesori konektor irigasi mikro AZUD (Made in Spain) dengan penyegelan presisi dan ketahanan kimia terhadap pupuk.",
+      "variants": ["Koneksi keamanan maksimum", "Pemasangan cepat & praktis", "Tahan bahan kimia pupuk"]
+    },
+    {
+      "name": "Azud Air Release Valve",
+      "image": "images/products/azud-air-release-valve.png",
+      "desc": "Katup pelepas udara efek ganda (Made in Spain) untuk mengeluarkan udara saat pipa terisi dan melindungi pipa saat pengosongan.",
+      "variants": ["Body polyamide fiberglass tahan UV", "Kapasitas udara min. 295 cfm", "Tekanan kerja hingga 225 psi / 16 bar"]
+    },
+    {
+      "name": "Azud Drip Emmiter Navia",
+      "image": "images/products/azud-drip-emmiter-navia.png",
+      "desc": "Dripper irigasi presisi (Made in Spain) dengan teknologi Pressure Compensating untuk lahan datar maupun miring.",
+      "variants": ["Pressure Compensating: 2,2L – 25L", "Non-Drain: 2,2L – 7,8L", "Kompatibel selang PE 16/20 mm & 5 mm"]
+    },
+    {
+      "name": "Azud Disc Filter Modular 100",
+      "image": "images/products/azud-disc-filter-modular-100.png",
+      "desc": "Filter cakram manual (Made in Spain) untuk aliran irigasi tekanan rendah dengan ketahanan tinggi dan perawatan mudah.",
+      "variants": ["Max Pressure 8 bar / 116 psi", "Flowrate 6 m³/jam (26 gpm)", "Kerapatan 130 Micron / 120 Mesh"]
+    },
+    {
+      "name": "Azud Screen Filter Modular 300",
+      "image": "images/products/azud-screen-filter-modular-300.png",
+      "desc": "Filter saringan mesh stainless steel AISI 316 manual (Made in Spain) untuk kinerja penyaringan optimal.",
+      "variants": ["Max Pressure 10 bar / 145 psi", "Flowrate 50 m³/jam (220 gpm)", "Kerapatan 130 Micron / 120 Mesh"]
+    },
+    {
+      "name": "Azud Disc Filter Helix System",
+      "image": "images/products/azud-disc-filter-helix-system.png",
+      "desc": "Sistem filtrasi cakram manual berpaten AZUD HELIX (Made in Spain) untuk keamanan filtrasi maksimum.",
+      "variants": ["Max Pressure 10 bar / 145 psi", "Flowrate 50 m³/jam (220 gpm)", "Kerapatan 130 Micron / 120 Mesh"]
+    },
+    {
+      "name": "Azud Sprint Drip Tape 16 mm",
+      "image": "images/products/azud-sprint-drip-tape-16-mm.png",
+      "desc": "Selang irigasi tetes dinding tipis dengan labirin anti-sedimentasi untuk keseragaman irigasi dan perlindungan dari penyumbatan.",
+      "variants": ["Diameter 16 mm", "Labirin anti-sedimentasi", "Tahan tekanan kerja tinggi"]
+    },
+    {
+      "name": "Azud Drip 16 mm",
+      "image": "images/products/azud-drip-16-mm.png",
+      "desc": "Selang PE 16 mm untuk pompa tekanan tinggi yang kuat dan tahan bahan kimia, ideal untuk fertigasi hidroponik.",
+      "variants": ["Diameter 16 mm, tebal 1,6 mm", "Warna hitam", "1 Roll = 400 meter"]
+    },
+    {
+      "name": "Shadenet",
+      "image": "images/products/shadenet.png",
+      "desc": "Jaring rajut pelindung tanaman dari sinar matahari berlebih dan gangguan hama untuk perkebunan, pertanian, dan tanaman hias.",
+      "variants": ["Benang monofilamen & flat", "Mengurangi intensitas matahari", "Cocok untuk greenhouse & lahan terbuka"]
+    },
+    {
+      "name": "Spring Clip Trinog",
+      "image": "images/products/spring-clip-trinog.png",
+      "desc": "Kawat penjepit khusus untuk memasang plastik UV atau paranet pada rangka greenhouse agar rapi dan kuat.",
+      "variants": ["Panjang 2 meter per batang", "Pemasangan cepat & kencang", "Kompatibel dengan Aluminium Profile"]
+    },
+    {
+      "name": "Alumunium Profile Trinog",
+      "image": "images/products/alumunium-profile-trinog.png",
+      "desc": "Profil aluminium dudukan spring clip untuk menjepit plastik UV atau paranet pada pembangunan rangka greenhouse.",
+      "variants": ["Panjang 4 meter per batang", "Material aluminium kokoh", "Digunakan bersama Spring Clip Trinog"]
+    },
+    {
+      "name": "Plastik UV AT Film",
+      "image": "images/products/plastik-uv-at-film.png",
+      "desc": "Film rumah kaca 6-mil super jernih dan tahan lama (4 tahun) dengan transmisi cahaya optimal serta fitur kompatibilitas lebah.",
+      "variants": ["Ketahanan 4 tahun (6-mil)", "Tersedia opsi opasitas putih 55%", "Lebar 16 ft (4,87 m) – 40 ft (12,19 m)"]
+    }
   ],
   "projects": [
     { "title": "Rehabilitasi Lahan Bekas Tambang", "category": "Kehutanan", "result": "Penanaman tanaman pionir dan pemeliharaan bertahap." },

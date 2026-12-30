@@ -7,7 +7,7 @@ export default function Products() {
     <Section title="Katalog Produk">
       <Grid>
         {products.map(p => (
-          <Card key={p.name} title={p.name}>
+          <Card key={p.name} title={p.name} image={p.image}>
             <p>{p.desc}</p>
             <ul className="list-disc pl-5">
               {p.variants.map(v => <li key={v}>{v}</li>)}
